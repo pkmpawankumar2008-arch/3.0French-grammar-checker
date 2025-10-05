@@ -1,0 +1,67 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7fa;
+  color: #232323;
+  margin: 0; padding: 0;
+}
+header {
+  background: #0a3871;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1em 2em;
+}
+.logo { display: flex; align-items: center; gap: 0.5em;}
+.flag { width: 10px; height: 30px; display: inline-block;}
+.flag.blue { background: #0055a4; }
+.flag.white { background: #fff; border: 1px solid #bbb;}
+.flag.red { background: #ef4135; }
+h1 { font-size: 1.4rem; margin: 0 0 0 0.5em;}
+#toggle-theme {
+  background: transparent; border: none; font-size: 1.3em; cursor: pointer;
+  color: #fff;
+}
+main {
+  max-width: 850px;
+  margin: 32px auto 0;
+  padding: 16px;
+  background: #fff;
+  border-radius: 12px; box-shadow: 0 0 12px #003e7060;
+}
+nav {
+  display: flex; gap: 1em; margin-bottom: 14px;
+}
+.tab { background: none; border: none; font-size: 1em; cursor: pointer; padding: 10px 14px; border-radius: 4px;}
+.tab.active { background: #0a3871; color: #fff; }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+textarea {
+  width: 100%; min-height: 110px; font-size: 1em; padding: 12px;
+  border-radius: 5px;
+  border: 1.5px solid #e0e0e0; box-sizing: border-box;
+  resize: vertical;
+  margin: 8px 0;
+}
+.actions { display: flex; align-items: center; gap: 1em;}
+#check { background: #0a3871; color: #fff; padding: 8px 18px; border: none; border-radius: 6px; font-size: 1.12em;}
+#stats { margin-left: auto; color: #777;}
+#error, .grammar, .conjugation, .accent, .style, .false-friend { font-weight: bold;}
+.grammar { background: #ffebe4; color: #be321c;}
+.conjugation { background: #e6f4fd; color: #206fa3;}
+.accent { background: #f3e9ff; color: #6f35cf;}
+.style { background: #fff3d6; color: #a47c1a;}
+.false-friend { background: #e2f5e4; color: #0a8d2d;}
+.highlight { padding: 2px 5px; border-radius: 3px; margin: 0 1px;}
+#error-detail {font-size: 1em; line-height:1.5;}
+ul {padding-left: 1.2em;}
+@media (max-width: 600px){
+  main {margin:8px; padding:8px;}
+  header {flex-direction:column; align-items:flex-start; gap:0.6em;}
+  .logo {flex-direction:row;gap:0.2em;}
+}
+body.dark { background: #101017; color: #fff; }
+body.dark main { background: #22223b;}
+body.dark textarea { background: #23233a; color: #fff;}
+body.dark header { background: #181c31; color: #fff; }
+.tab-content { padding: 8px 0; }

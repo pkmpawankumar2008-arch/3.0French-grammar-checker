@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correcteur de Grammaire Française</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="flag blue"></span>
+            <span class="flag white"></span>
+            <span class="flag red"></span>
+            <h1>Correcteur de Grammaire Française</h1>
+        </div>
+        <button id="toggle-theme" aria-label="Changer le thème">🌙</button>
+    </header>
+    <main>
+        <nav>
+            <button class="tab active" data-tab="checker">Vérificateur</button>
+            <button class="tab" data-tab="tips">Conseils</button>
+            <button class="tab" data-tab="samples">Exemples</button>
+            <button class="tab" data-tab="about">À propos</button>
+        </nav>
+        <section id="checker" class="tab-content active">
+            <textarea id="input" placeholder="Tapez ou collez votre texte français ici"></textarea>
+            <div class="actions">
+                <button id="check">Vérifier la grammaire</button>
+                <span id="stats"></span>
+            </div>
+            <div id="output"></div>
+        </section>
+        <section id="tips" class="tab-content"></section>
+        <section id="samples" class="tab-content"></section>
+        <section id="about" class="tab-content">
+            <h2>À propos</h2>
+            <p>
+                Ce correcteur de grammaire français détecte rapidement les erreurs courantes : accords, conjugaisons, fautes d'accord, faux-amis, accents. Il explique chaque erreur afin d'aider à apprendre la langue plus efficacement.
+            </p>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
